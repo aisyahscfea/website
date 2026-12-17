@@ -1,6 +1,6 @@
 ## personal website (draft)
 <a href="https://aisyahscfea.github.io/website-ai/" target="_blank" rel="noopener noreferrer">
-  Visit My Website ↗
+  Visit My Website
 </a> 
 
 used chatgpt for draft, ill learn and update my website in the future
