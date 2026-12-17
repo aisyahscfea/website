@@ -8,5 +8,5 @@ as of now im focusing on C++
 
 ### Plan
 - learn html and css in february 2027 (sem break)
-- update my website to look like it was designed by human
+- add a human touch to my web design
 
