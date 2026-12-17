@@ -3,7 +3,7 @@
   Visit My Website
 </a> 
 
-used chatgpt for draft, ill learn and update my website in the future
+used chatgpt for draft, ill learn more and update my website in the future  
 as of now im focusing on C++
 
 ### Plan
