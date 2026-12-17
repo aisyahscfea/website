@@ -1,5 +1,5 @@
 ## personal website (draft)
-<a href="https://your-website-link.com" target="_blank" rel="noopener noreferrer">
+<a href="https://aisyahscfea.github.io/website-ai/" target="_blank" rel="noopener noreferrer">
   Visit My Website ↗
 </a> 
 
